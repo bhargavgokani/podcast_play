@@ -1,0 +1,119 @@
+[
+  {
+    "id": "1",
+    "title": "The Thumbnail Experience",
+    "author": "Media3 Labs LLC",
+    "thumbnail": "assets/img/thumbnail.png",
+    "description": "Welcome to The Thumbnail Experience, a podcast where we explore emerging technologies including blockchain, web3, NFTs, and decentralized systems with industry leaders and innovators.",
+    "episodes": [
+      {
+        "id": "ep1",
+        "title": "Episode 1",
+        "description": "In this conversation, meta-david interviews Sandy Carter from Unstoppable Domains and discusses the benefits of Web3 and digital ownership.",
+        "dateTime": "Wed, 11 Jan 2023 9:00 PM",
+        "duration": "Wed, 11 Jan 2023 13:00",
+        "audioUrl": "https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3",
+        "audioDesc": "In this episode, we dive into the core ideas behind today’s digital transformation, exploring how emerging technologies, real-world use cases, and industry insights are shaping the future. Through practical examples and expert perspectives, this discussion helps listeners understand key concepts in a simple and engaging way."
+      },
+      {
+        "id": "ep2",
+        "title": "Episode 2",
+        "description": "A deep dive into blockchain adoption and how decentralized technologies are shaping the future of the internet.",
+        "dateTime": "Wed, 18 Jan 2023 9:00 PM",
+        "duration": "Wed, 11 Jan 2023 13:00",
+        "audioUrl": "https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3",
+        "audioDesc": "In this episode, we dive into the core ideas behind today’s digital transformation, exploring how emerging technologies, real-world use cases, and industry insights are shaping the future. Through practical examples and expert perspectives, this discussion helps listeners understand key concepts in a simple and engaging way."
+      },
+      {
+        "id": "ep3",
+        "title": "Episode 3",
+        "description": "An introductory trailer episode explaining what listeners can expect from upcoming conversations and topics.",
+        "dateTime": "Wed, 25 Jan 2023 9:00 PM",
+        "duration": "Wed, 11 Jan 2023 13:00",
+        "audioUrl": "https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3",
+        "audioDesc": "In this episode, we dive into the core ideas behind today’s digital transformation, exploring how emerging technologies, real-world use cases, and industry insights are shaping the future. Through practical examples and expert perspectives, this discussion helps listeners understand key concepts in a simple and engaging way."
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Future of Web3",
+    "author": "Crypto Talks",
+    "thumbnail": "assets/img/thumbnail.png",
+    "description": "Future of Web3 explores decentralized finance, NFTs, DAOs, and the evolving blockchain ecosystem with experts from the crypto industry.",
+    "episodes": [
+      {
+        "id": "ep1",
+        "title": "Episode 1",
+        "description": "Understanding the fundamentals of Web3 and how it differs from traditional internet platforms.",
+        "dateTime": "Mon, 02 Feb 2023 8:00 PM",
+        "duration": "Wed, 11 Jan 2023 13:00",
+        "audioUrl": "https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3",
+        "audioDesc": "In this episode, we dive into the core ideas behind today’s digital transformation, exploring how emerging technologies, real-world use cases, and industry insights are shaping the future. Through practical examples and expert perspectives, this discussion helps listeners understand key concepts in a simple and engaging way."
+      },
+      {
+        "id": "ep2",
+        "title": "Episode 2",
+        "description": "Exploring decentralized finance and its impact on global financial systems.",
+        "dateTime": "Mon, 09 Feb 2023 8:00 PM",
+        "duration": "Wed, 11 Jan 2023 13:00",
+        "audioUrl": "https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3",
+        "audioDesc": "In this episode, we dive into the core ideas behind today’s digital transformation, exploring how emerging technologies, real-world use cases, and industry insights are shaping the future. Through practical examples and expert perspectives, this discussion helps listeners understand key concepts in a simple and engaging way."
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Decentralized World",
+    "author": "Tech Cast",
+    "thumbnail": "assets/img/thumbnail.png",
+    "description": "Decentralized World covers how distributed systems, blockchain, and peer-to-peer technologies are transforming modern applications.",
+    "episodes": [
+      {
+        "id": "ep1",
+        "title": "Episode 1",
+        "description": "A beginner-friendly overview of decentralization and its real-world applications.",
+        "dateTime": "Fri, 10 Mar 2023 7:00 PM",
+        "duration": "Wed, 11 Jan 2023 13:00",
+        "audioUrl": "https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3",
+        "audioDesc": "In this episode, we dive into the core ideas behind today’s digital transformation, exploring how emerging technologies, real-world use cases, and industry insights are shaping the future. Through practical examples and expert perspectives, this discussion helps listeners understand key concepts in a simple and engaging way."
+      },
+      {
+        "id": "ep2",
+        "title": "Episode 2",
+        "description": "How decentralized systems improve security, scalability, and transparency.",
+        "dateTime": "Fri, 17 Mar 2023 7:00 PM",
+        "duration": "Wed, 11 Jan 2023 13:00",
+        "audioUrl": "https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3",
+        "audioDesc": "In this episode, we dive into the core ideas behind today’s digital transformation, exploring how emerging technologies, real-world use cases, and industry insights are shaping the future. Through practical examples and expert perspectives, this discussion helps listeners understand key concepts in a simple and engaging way."
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Startup Stories",
+    "author": "Founders Hub",
+    "thumbnail": "assets/img/thumbnail.png",
+    "description": "Startup Stories features conversations with founders and entrepreneurs sharing insights, failures, and lessons from their startup journeys.",
+    "episodes": [
+      {
+        "id": "ep1",
+        "title": "Episode 1",
+        "description": "How to validate startup ideas and build products users love.",
+        "dateTime": "Tue, 04 Apr 2023 6:00 PM",
+        "duration": "Wed, 11 Jan 2023 13:00",
+        "audioUrl": "https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3",
+        "audioDesc": "In this episode, we dive into the core ideas behind today’s digital transformation, exploring how emerging technologies, real-world use cases, and industry insights are shaping the future. Through practical examples and expert perspectives, this discussion helps listeners understand key concepts in a simple and engaging way."
+      },
+      {
+        "id": "ep2",
+        "title": "Episode 2",
+        "description": "Fundraising strategies and common mistakes early-stage founders should avoid.",
+        "dateTime": "Tue, 11 Apr 2023 6:00 PM",
+        "duration": "Wed, 11 Jan 2023 13:00",
+        "audioUrl": "https://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3",
+        "audioDesc": "In this episode, we dive into the core ideas behind today’s digital transformation, exploring how emerging technologies, real-world use cases, and industry insights are shaping the future. Through practical examples and expert perspectives, this discussion helps listeners understand key concepts in a simple and engaging way."
+      }
+    ]
+  }
+]
